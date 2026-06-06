@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore - Tienda de Tecnologia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-house me-2"></i>TechStore
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#inicio"><i class="bi bi-house me-1"></i>Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#productos"><i class="bi bi-grid me-1"></i>Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#carrito"><i class="bi bi-cart me-1"></i>Carrito</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto"><i class="bi bi-person me-1"></i>Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="banner-principal">
+    <div class="container py-5">
+      <div class="row align-items-center min-vh-banner">
+        <div class="col-lg-7 col-md-8">
+          <p class="badge text-bg-info text-dark mb-3">Tecnologia para estudiar, jugar y crear</p>
+          <h1 class="display-5 fw-bold text-white">Encuentra tus dispositivos favoritos en un solo lugar</h1>
+          <p class="lead text-white-50 mb-4">Explora laptops, accesorios, celulares y equipos seleccionados para mejorar tu experiencia digital.</p>
+          <a href="#productos" class="btn btn-info btn-lg fw-semibold">
+            <i class="bi bi-cart me-2"></i>Ver productos
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="productos" class="py-5">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+          <div>
+            <span class="section-kicker">Catalogo</span>
+            <h2 class="fw-bold mb-1">Productos destacados</h2>
+            <p class="text-muted mb-0">Agrega articulos al carrito y revisa el subtotal en tiempo real.</p>
+          </div>
+          <a href="#carrito" class="btn btn-outline-dark">
+            <i class="bi bi-cart me-2"></i>Ir al carrito
+          </a>
+        </div>
+
+        <div class="row g-4" id="listaProductos">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Laptop Gamer">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Laptop Gamer</h3>
+                <p class="card-text text-muted">Equipo potente con tarjeta grafica dedicada, ideal para videojuegos y edicion.</p>
+                <p class="precio fw-bold mb-3">$3.500.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Laptop Gamer', 3500000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Smartphone Pro">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Smartphone Pro</h3>
+                <p class="card-text text-muted">Celular de alto rendimiento con camara avanzada y pantalla de gran calidad.</p>
+                <p class="precio fw-bold mb-3">$2.200.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Smartphone Pro', 2200000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Monitor 4K">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Monitor 4K</h3>
+                <p class="card-text text-muted">Pantalla amplia con resolucion 4K, excelente para diseno, estudio y trabajo.</p>
+                <p class="precio fw-bold mb-3">$1.450.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Monitor 4K', 1450000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Audifonos Bluetooth">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Audifonos Bluetooth</h3>
+                <p class="card-text text-muted">Sonido envolvente, conexion inalambrica y bateria para largas jornadas.</p>
+                <p class="precio fw-bold mb-3">$320.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Audifonos Bluetooth', 320000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Teclado Mecanico">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Teclado Mecanico</h3>
+                <p class="card-text text-muted">Teclado retroiluminado con respuesta rapida para programar y jugar comodo.</p>
+                <p class="precio fw-bold mb-3">$280.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Teclado Mecanico', 280000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card producto-card h-100">
+              <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80" class="card-img-top" alt="Mouse Inalambrico">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h5 card-title">Mouse Inalambrico</h3>
+                <p class="card-text text-muted">Mouse ergonomico con precision ajustable y conexion estable para el dia a dia.</p>
+                <p class="precio fw-bold mb-3">$150.000</p>
+                <button class="btn btn-primary mt-auto" onclick="agregarProducto('Mouse Inalambrico', 150000)">
+                  <i class="bi bi-cart me-2"></i>Agregar al carrito
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="carrito" class="py-5 bg-light">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="carrito-panel">
+              <div class="d-flex flex-column flex-sm-row justify-content-between gap-3 mb-3">
+                <div>
+                  <span class="section-kicker">Compra</span>
+                  <h2 class="fw-bold mb-0"><i class="bi bi-cart me-2"></i>Carrito de compras</h2>
+                </div>
+                <button class="btn btn-danger align-self-start" onclick="vaciarCarrito()">
+                  <i class="bi bi-trash me-2"></i>Vaciar carrito
+                </button>
+              </div>
+
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th>Producto</th>
+                      <th>Precio</th>
+                      <th>Cantidad</th>
+                      <th>Subtotal</th>
+                      <th>Accion</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tablaCarrito">
+                    <tr id="carritoVacio">
+                      <td colspan="5" class="text-center text-muted py-4">No hay productos en el carrito.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <aside class="resumen-compra">
+              <h3 class="h5 fw-bold mb-3">Resumen</h3>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Articulos</span>
+                <strong id="cantidadTotal">0</strong>
+              </div>
+              <div class="d-flex justify-content-between fs-5 border-top pt-3">
+                <span>Total</span>
+                <strong id="totalCarrito">$0</strong>
+              </div>
+              <form class="mt-4">
+                <label for="correoCliente" class="form-label">Correo para recibir novedades</label>
+                <input type="email" class="form-control" id="correoCliente" placeholder="cliente@email.com">
+                <button type="button" class="btn btn-dark w-100 mt-3">
+                  <i class="bi bi-person me-2"></i>Registrarme
+                </button>
+              </form>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; 2026 TechStore. Proyecto Frontend.</p>
+      <div class="d-flex gap-3">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#carrito">Carrito</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
